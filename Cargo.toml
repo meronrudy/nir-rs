@@ -1,11 +1,23 @@
 [workspace]
 members = [
+members = [
+    "crates/nir-ir",
+    "crates/nir-ir",
+    "crates/nir-io",
+    "crates/nir-io",
+    "crates/nir-cli",
+    "crates/nir-cli",
+    "crates/nir-python",
+    "crates/nir-python",
+]
+]
+resolver = "2"
+default-members = [
     "crates/nir-ir",
     "crates/nir-io",
     "crates/nir-cli",
-    "crates/nir-python",
 ]
-resolver = "2"
+
 
 [workspace.package]
 edition = "2021"
