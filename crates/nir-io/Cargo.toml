@@ -1,0 +1,23 @@
+[package]
+name = "nir-io"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Canonical IO for nir-rs (CBOR and legacy HDF5 reader)"
+
+[features]
+default = ["cbor"]
+cbor = []
+legacy-hdf5 = []
+
+[dependencies]
+nir-ir = { path = "../nir-ir" }
+serde = { workspace = true }
+ciborium = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }

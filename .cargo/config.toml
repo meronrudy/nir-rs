@@ -1,0 +1,17 @@
+[build]
+target-dir = "target"
+
+[env]
+RUSTFLAGS = "-C codegen-units=1 -C lto=fat -C panic=abort -C target-feature=-fma"
+
+[profile.dev]
+incremental = false
+codegen-units = 1
+lto = "fat"
+panic = "abort"
+
+[profile.release]
+incremental = false
+codegen-units = 1
+lto = "fat"
+panic = "abort"

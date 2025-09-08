@@ -1,0 +1,24 @@
+[package]
+name = "nir-python"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "PyO3 bindings for nir-rs"
+authors = ["NIR Contributors"]
+
+[lib]
+name = "nir_python"
+crate-type = ["cdylib"]
+
+[features]
+default = []
+extension-module = ["pyo3/extension-module", "pyo3/abi3-py38"]
+
+[dependencies]
+pyo3 = { version = "0.21", features = ["abi3-py38"] }
+nir-io = { path = "../nir-io", features = ["cbor"] }
+nir-ir = { path = "../nir-ir" }
+serde = { workspace = true }
+
+[package.metadata.maturin]
+name = "nir_python"

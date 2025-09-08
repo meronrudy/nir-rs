@@ -1,0 +1,14 @@
+[package]
+name = "nir-ir"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "NIR IR core types with determinism-first containers"
+
+[dependencies]
+serde = { workspace = true }
+serde_bytes = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }

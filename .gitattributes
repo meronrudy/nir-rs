@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Treat binary artifacts as binary
+*.cbor binary
+*.nir binary
+*.h5 binary
+*.npy binary
+*.npz binary
+
+# Keep Cargo.lock LF and not normalized to avoid platform diffs
+Cargo.lock text eol=lf

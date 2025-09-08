@@ -1,0 +1,18 @@
+[package]
+name = "nir-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "CLI for nir-rs"
+
+[dependencies]
+clap = { workspace = true }
+nir-io = { path = "../nir-io", features = ["cbor"] }
+nir-ir = { path = "../nir-ir" }
+anyhow = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+
+[dev-dependencies]
+assert_cmd = { workspace = true }
+predicates = { workspace = true }
