@@ -345,10 +345,21 @@ dependencies = [
  "assert_cmd",
  "clap",
  "hex",
+ "nir-ec",
  "nir-io",
  "nir-ir",
  "predicates",
+ "serde_json",
  "sha2",
+]
+
+[[package]]
+name = "nir-ec"
+version = "0.1.0"
+dependencies = [
+ "nir-ir",
+ "serde",
+ "thiserror",
 ]
 
 [[package]]
@@ -379,10 +390,12 @@ dependencies = [
 name = "nir-python"
 version = "0.1.0"
 dependencies = [
+ "nir-ec",
  "nir-io",
  "nir-ir",
  "pyo3",
  "serde",
+ "serde_json",
 ]
 
 [[package]]

@@ -18,7 +18,9 @@ extension-module = ["pyo3/extension-module", "pyo3/abi3-py38"]
 pyo3 = { version = "0.21", features = ["abi3-py38"] }
 nir-io = { path = "../nir-io", features = ["cbor"] }
 nir-ir = { path = "../nir-ir" }
+nir-ec = { path = "../nir-ec" }
 serde = { workspace = true }
+serde_json = { workspace = true }
 
 [package.metadata.maturin]
 name = "nir_python"

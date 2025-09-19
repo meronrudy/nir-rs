@@ -7,10 +7,12 @@ macro_rules! id_newtype {
         pub struct $name(String);
 
         impl $name {
-            pub fn new<S: Into<String>(s: S) -> Self {
+            pub fn new<S: Into<String>>(s: S) -> Self {
                 Self(s.into())
             }
-            pub fn as_str(&self) -> &str { &self.0 }
+            pub fn as_str(&self) -> &str {
+                &self.0
+            }
         }
 
         impl fmt::Display for $name {

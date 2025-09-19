@@ -1,15 +1,10 @@
 [workspace]
 members = [
-members = [
-    "crates/nir-ir",
     "crates/nir-ir",
     "crates/nir-io",
-    "crates/nir-io",
-    "crates/nir-cli",
     "crates/nir-cli",
     "crates/nir-python",
-    "crates/nir-python",
-]
+    "crates/nir-ec",
 ]
 resolver = "2"
 default-members = [
@@ -18,11 +13,10 @@ default-members = [
     "crates/nir-cli",
 ]
 
-
 [workspace.package]
 edition = "2021"
 license = "MIT OR Apache-2.0"
-rust-version = "1.78"
+rust-version = "1.82"
 authors = ["NIR Contributors <devnull@example.com>"]
 
 [workspace.dependencies]
@@ -41,3 +35,4 @@ proptest = "1.4"
 serde_json = "1.0"
 assert_cmd = "2.0"
 predicates = "3.1"
+
